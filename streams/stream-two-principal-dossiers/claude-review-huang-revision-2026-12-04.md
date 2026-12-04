@@ -56,3 +56,26 @@ These additions are new relative to a211a89 and should be merged into `dossier.m
 3. Recode the ruling as node, re-opened and contested, at D, with a re-test in Feb 2027.
 4. Merge the keepers listed above, with a citation for each figure.
 5. Read the Nov 22 catch-up ledger and the Nov 25, Nov 26, Dec 3 and Dec 4 Stream One ledgers first. If repo access is unavailable, Jeff can paste them.
+
+---
+
+## Addendum (Dec 4, later): in-place revision adopted
+
+Gemini's second pass was relayed by Jeff and adopted as the canonical `jensen-huang/dossier.md`. It was built from the a211a89 text and a ledger bundle supplied by Claude.
+
+**Closes:**
+- H1: principal-status section added, covering the resignation, the reinstatement, the government's role and the open probes.
+- H2: the ruling is recoded as node, re-opened, contested, at D, with a re-test in Feb 2027.
+- H3: the $250B→$105B cut, the $102B in leases and the $390B in supply commitments are reconciled.
+- H4: Kress's remarks are coded as an ISIW candidate and rejected, with reasons.
+- H5: the narrative is recoded as "Expansive Substrate Demand, Contested Credit Underwriting".
+- The parts worth keeping are merged.
+
+Every sourced item from a211a89 is retained. New figures (the Q3 revenue figures, Q4 guidance, the $32B neocloud commitments, the Anthropic IPO stake, Valor) were checked against the ledgers and the Musk dossier.
+
+**Claude's filing pass:**
+- Stripped the `google.com/search?q=` link wrappers. All repo links resolve.
+- Replaced the two "[suspicious link removed]" placeholders with the Reuters SEC-probe and reinstatement URLs from the Nov 22 and Nov 26 ledgers.
+- Converted the text to markdown, split long paragraphs into lists, and added a conflict disclosure. No claim or grade was changed.
+
+**Still open (minor):** the rack power figures (200–250 kW and ~600 kW) and the HBM pin speeds are held at B pending a source. The $32B neocloud figure rests on Business Insider (B).
