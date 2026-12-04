@@ -2,7 +2,7 @@
 
 **Tool:** Grok Bot — Collapse Signature Research  
 **Stream:** One (Data Ledger)  
-**Filed:** 2026-11-22 (DRAFT — not committed)  
+**Filed:** 2026-11-22 (committed to main as 21817127)  
 **Coverage:** Oracle IG re-test; Anthropic concentration / disclosure watch; vehicle disclosure; NVIDIA supplier-or-node; founder-class UHI framing; self-indictment timing candidates  
 **Confidence summary:** Mostly A (ratings actions, SEC filings, company releases, principal X posts, Anthropic's own reports). B for multi-outlet reporting of filing contents and CDS levels. C for single-outlet deal reports, marked **REPORTED — pending verification**. Assessments are D.  
 **Purpose:** Close the nine-week gap since the 2026-09-18 entry and record where each standing watch's status changed.

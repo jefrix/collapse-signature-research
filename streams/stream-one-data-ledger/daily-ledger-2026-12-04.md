@@ -71,7 +71,7 @@
 | UHI framing | None | No change |
 | Self-indictment | OpenAI miss as a concentration test | Flag only |
 
-**Action:** Not filed. No immediate-flag trigger; awaiting the owner's decision to file. No synthesis or dossier rewrite.
+**Action:** Filed to main (b0a8630). No immediate-flag trigger. No synthesis or dossier rewrite.
 
 ---
 

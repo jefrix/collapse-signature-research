@@ -8,7 +8,7 @@
 - Status updated with date and source.
 - Cross-referenced to daily ledger and weekly synthesis.
 
-**Last Updated:** November 22, 2026 (full sweep). Rows marked "not resolved in this sweep" got no usable evidence from a single web pass.
+**Last Updated:** December 4, 2026 (interim sweep: Oracle and Huang rows; see Change Log). Nov 22, 2026 full sweep. Rows marked "not resolved in this sweep" got no usable evidence from a single web pass.
 
 ---
 
@@ -91,7 +91,7 @@
 | Groundbreaking or power-activation dates for the Abilene 1.2GW cluster | **Triggered** | Nov 22, 2026 | Abilene is energized and delivering: 131,000 GPUs delivered in FQ1 FY27, with ~75% of total capacity delivered to the customer (Oracle Q1 FY27, Sep 10, 2026). |
 | OCI revenue growth slowdown below 50% YoY | Not triggered | Nov 22, 2026 | OCI revenue was $7.4B, +121% y/y (Q1 FY27, Sep 10, 2026). RPO $664B. Growth accelerating, not slowing. |
 | Public announcement of "Stargate Phase II" funding partners | Monitoring | Nov 22, 2026 | No named Phase II funding partners found. Oracle Stargate sites total ~8.1 GW (Abilene/Shackleford, Doña Ana, Port Washington, Saline). |
-| Oracle retains investment-grade rating (May 15 resolution: CONFIRMED HOLDS) | **Holds — rating–market divergence** | Nov 22, 2026 | S&P BBB- (stable), Moody's Baa2 (negative), Fitch BBB. 5-yr CDS ~295–305 bps (Nov 7–13), trading near the single-B index. A cut to junk by S&P, or by Moody's following its negative outlook, resolves the prediction as FAILED. See `oct-nov-catchup-ledger-2026-11-22.md`. |
+| Oracle retains investment-grade rating (May 15 resolution: CONFIRMED HOLDS) | **Holds — rating–market divergence (widening)** | Dec 4, 2026 | S&P BBB- (stable), Moody's Baa2 (negative), Fitch BBB; no agency action since Nov 2. 5-yr CDS at records ~356–365 bps (Nov 24–30; DTCC tape, S&P MI; B). NY court denied Oracle's motion to dismiss the bondholder suit over OpenAI dependence (Dec 2; B). WSJ: OpenAI ~20% below internal Q4 revenue target (Dec 4; B). Checkpoint: FQ2 results Dec 14. See `daily-ledger-2026-12-03.md`, `daily-ledger-2026-12-04.md`. A cut to junk by S&P, or by Moody's following its negative outlook, resolves the prediction as FAILED. See `oct-nov-catchup-ledger-2026-11-22.md`. |
 
 ---
 
@@ -141,13 +141,14 @@
 
 | Signal | Status | Last Checked | Notes / Source |
 |--------|--------|--------------|----------------|
-| Principal status | **Changed — principal departed** | Nov 22, 2026 | Huang resigned as CEO and director after a board code-of-conduct finding (reported with Q3 FY27, 17 Nov). Colette Kress is interim CEO and CFO. Board says he will not return as CEO. |
-| NVIDIA continues credit-wrap / residual-value support on financing deals | Monitoring | Nov 22, 2026 | Supply commitments $279B → $390B. Management now says it will take part "selectively"; future support focused on land, power and shell. A pullback from credit wraps would argue against the node reading. See `oct-nov-catchup-ledger-2026-11-22.md`. |
+| Principal status | **Reversed — principal reinstated** | Dec 4, 2026 | Huang resigned Nov 11–12, then was reinstated as President, CEO and director on Nov 22–23 (NVIDIA 8-K, A) after "input from senior levels of the United States government" (B: Trump says he convinced the board). Kress back to CFO only. SEC, House and California AG probes remain open. See `daily-ledger-2026-11-26.md`. |
+| NVIDIA continues credit-wrap / residual-value support on financing deals | Monitoring — node re-opened, contested by credit | Dec 4, 2026 | Since reinstatement, no change to the "selective" framework found; credit markets priced no relief; an NVIDIA-backstopped $3.1B ZanKore loan has stalled in syndication (B). Earlier: supply commitments $279B → $390B. Management now says it will take part "selectively"; future support focused on land, power and shell. A pullback from credit wraps would argue against the node reading. See `oct-nov-catchup-ledger-2026-11-22.md`. |
 
 ---
 
 ## Notes & Next Steps
 
+- **Dec 4, 2026 interim sweep (Claude):** Oracle IG row updated (record CDS, bondholder ruling, OpenAI revenue miss); Huang principal status reversed (reinstated); NVIDIA credit-wrap row noted node re-opened. Other rows unchanged pending the Dec 31 review.
 - **Nov 22, 2026 refresh:** triggered signals are now BXDC IPO, BCRED two-quarter cap, and gold (stale threshold, corrected). Oracle IG carries a divergence flag, and a Huang/NVIDIA section was added. Full sweep completed the same day (next bullet).
 - **Full sweep (Nov 22):** newly triggered: Schwarzman JV partner, Abilene power-on, Hassabis timeline revision. Resolved: Intersect closed. Contradicted: Network School expansion (Malaysia eviction). Contested: Amodei human-surpassing model by Q4 (resolve Dec 31). Near misses: Griffin on tariffs, Dalio on bubble/capex. Year-end deadlines: Gemini 4 SOTA, TML-Interaction-Large, Amodei model.
 

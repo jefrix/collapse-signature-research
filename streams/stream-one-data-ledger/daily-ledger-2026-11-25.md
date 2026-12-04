@@ -1,7 +1,7 @@
 # Daily Ledger — 2026-11-25
 
 **Tool:** Grok Bot — Collapse Signature Research  
-**Date:** 2026-11-25 (DRAFT — not committed)  
+**Date:** 2026-11-25 (committed to main as 2f52824; overlaps daily-ledger-2026-11-26.md, which is the fuller record for Nov 22–26)  
 **Stream:** One (Data Ledger)  
 **Coverage window:** 2026-11-22 → 2026-11-25  
 **Confidence summary:** A for the NVIDIA 8-K, the Oracle statement and Anthropic's own Siren post. B for multi-outlet CDS levels and the Trump quote. C for single-outlet items, marked **REPORTED — pending verification**. Assessments are D.  

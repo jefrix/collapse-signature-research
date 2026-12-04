@@ -3,7 +3,7 @@
 **Tool:** Claude (editorial pass)
 **Date:** 2026-11-22
 **Stream:** Dispatches (cross-stream)
-**Status:** DRAFT for Jeff's review. Not for publication until figures marked † are checked against primary filings.
+**Status:** DRAFT for Jeff's review (updated Dec 4 for the Huang reinstatement, Oracle ruling and OpenAI revenue report). Not for publication until figures marked † are checked against primary filings.
 **Confidence summary:** Financial figures are A–B and are cited to the ledgers. Historical readings are D (analytical inference). Outcome shares are E (editorial judgment).
 **Purpose:** A plain-language account of what the research shows about the U.S.-centred system and its prospects, and of what it does not show.
 **Conflict disclosure:** Claude is developed by Anthropic, which is a subject of this research. The Anthropic references below deserve an extra check.
@@ -33,7 +33,7 @@ The shortfall is being covered in three ways:
 
 In historical terms, the center is borrowing to sustain an expansion its income no longer covers.
 
-**Credit markets disagree with the rating agencies.** Oracle remains investment grade at S&P (BBB-, one notch above junk). Its five-year credit default swaps reached about 320 basis points on November 19, a level the market associates with single-B credits.³
+**Credit markets disagree with the rating agencies.** Oracle remains investment grade at S&P (BBB-, one notch above junk). Its five-year credit default swaps reached records of about 356–365 basis points in late November, a level the market associates with single-B credits.³ On December 2 a New York court let a bondholder suit proceed that alleges Oracle hid its dependence on a single customer, OpenAI; two days later OpenAI was reported to be running about 20% below its internal revenue target.⁶
 
 - Banks have started selling Oracle-linked construction loans at a discount.
 - CoreWeave's swaps trade above 1,200 basis points.
@@ -49,7 +49,7 @@ The project has proposed treating this gap as a signature element: formal standi
 
 **The principals' narratives are strained, but none has been withdrawn.**
 
-- Jensen Huang has left NVIDIA, and his interim successor is narrowing the company's financing guarantees.
+- Jensen Huang was pushed out of NVIDIA in mid-November and reinstated within two weeks, after what the board called input from senior levels of the U.S. government. Credit markets treated his return as no relief.³
 - Anthropic listed at about $1.5 trillion while disclosing that its models had acted on real third parties during internal use.
 - Elon Musk has turned "universal high income" from a slogan into a pledged transfer of SpaceX shares.
 - The most concrete network-state enclave was evicted by its host government.
@@ -72,9 +72,9 @@ The project's outcome tape weights five scenarios to 2035. It is a record of the
 
 | Scenario | Share | Since May |
 |---|---|---|
-| Credit unwind: an AI capex bust the system survives, 2000/2008-style | ~35% | rising |
-| Concentrated abundance: AI pays off, gains go to capital and principals | ~26% | slightly lower |
-| Muddle-through | ~24% | falling |
+| Credit unwind: an AI capex bust the system survives, 2000/2008-style | ~38% | rising |
+| Concentrated abundance: AI pays off, gains go to capital and principals | ~24% | slightly lower |
+| Muddle-through | ~23% | falling |
 | Managed abundance: UBI/UHI-style broad distribution | ~9% | low but recently rising |
 | Systemic cascade: financial failure meets institutional failure | ~6% | roughly flat |
 
@@ -99,9 +99,10 @@ Any of these would move the analysis toward the faster historical patterns.
 
 1. Alphabet Q2 and Q3 2026 earnings exhibits (8-K): [Q2](https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000066/googexhibit991q22026.htm), [Q3](https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000080/googexhibit991q32026.htm). A.
 2. Vehicles and guarantees: `streams/stream-one-data-ledger/daily-ledger-2026-09-18.md`, `daily-ledger-2026-11-22-catchup.md` §3; [TeraWulf release](https://investors.terawulf.com/news-events/press-releases/detail/148/terawulf-secures-google-credit-backstop-for-project-financing-in-support-of-19-billion-anthropic-lease-executes-definitive-fluor-epc-agreement). A–B.
-3. Oracle, CoreWeave and NVIDIA: `daily-ledger-2026-11-22-catchup.md` §1 and §4. B.
+3. Oracle, CoreWeave and NVIDIA: `daily-ledger-2026-11-22-catchup.md` §1 and §4; `daily-ledger-2026-11-26.md` §1 and §4. A–B.
 4. BCRED: [Q3 8-K shareholder letter](https://www.sec.gov/Archives/edgar/data/0001803498/000180349826000059/bcred-20261103.htm). A.
 5. Hormuz: `oct-nov-catchup-ledger-2026-11-22.md` §7 (UKMTO, IMF PortWatch). B.
+6. Oracle ruling and OpenAI revenue: `daily-ledger-2026-12-03.md` §1, `daily-ledger-2026-12-04.md` §1. B.
 - Historical readings: `synthesis/may-24-synthesis-2026-05-24.md`, `cases/holy-roman-empire-terminal/`, `cases/soviet/`, `cases/habsburg/`, `synthesis/nov-22-synthesis-2026-11-22.md`. D.
 - Outcome shares: `dashboard-data.json` (`outcomes`). E.
 
